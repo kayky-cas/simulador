@@ -1,0 +1,53 @@
+random:
+  a: 24
+  c: 6
+  m: 2003
+  seed: 8
+
+simulation:
+  random_count: 100000
+  first_arrival: 2.0
+
+arrivals:
+  queue: "1"
+  min: 2.0
+  max: 4.0
+
+queues:
+  - id: "1"
+    servers: 1
+    capacity: infinite
+    service:
+      min: 1.0
+      max: 2.0
+    routes:
+      - probability: 0.8
+        target: "2"
+      - probability: 0.2
+        target: "3"
+
+  - id: "2"
+    servers: 2
+    capacity: 5
+    service:
+      min: 4.0
+      max: 6.0
+    routes:
+      - probability: 0.3
+        target: "1"
+      - probability: 0.5
+        target: "3"
+      - probability: 0.2
+        target: exit
+
+  - id: "3"
+    servers: 2
+    capacity: 10
+    service:
+      min: 5.0
+      max: 15.0
+    routes:
+      - probability: 0.7
+        target: "2"
+      - probability: 0.3
+        target: exit
