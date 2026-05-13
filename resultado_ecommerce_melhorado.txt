@@ -1,0 +1,62 @@
+Simulacao de rede de filas
+Tempo global da simulacao: 48762.9186
+Numeros pseudoaleatorios utilizados: 100000
+Encerrada por limite de aleatorios: sim
+
+Fila ANTIFRAUDE (G/G/2/12)
+Clientes que entraram: 20702
+Clientes atendidos: 20658
+Clientes perdidos: 38
+Estado | Tempo acumulado | Probabilidade
+     0 |         63.2541 |     0.001297
+     1 |       4580.7034 |     0.093938
+     2 |      10445.2172 |     0.214204
+     3 |       9626.6096 |     0.197417
+     4 |       6957.2142 |     0.142674
+     5 |       5131.8717 |     0.105241
+     6 |       3963.3445 |     0.081278
+     7 |       3115.4314 |     0.063889
+     8 |       2098.3939 |     0.043033
+     9 |       1223.7858 |     0.025097
+    10 |        846.4044 |     0.017358
+    11 |        527.0569 |     0.010809
+    12 |        183.6316 |     0.003766
+Populacao media: 4.054182
+
+Fila ATENDIMENTO (G/G/2/8)
+Clientes que entraram: 6139
+Clientes atendidos: 6132
+Clientes perdidos: 6
+Estado | Tempo acumulado | Probabilidade
+     0 |       8108.2212 |     0.166278
+     1 |      13978.0275 |     0.286653
+     2 |      11963.1023 |     0.245332
+     3 |       7195.6096 |     0.147563
+     4 |       4041.2436 |     0.082875
+     5 |       2081.4284 |     0.042685
+     6 |        885.9481 |     0.018168
+     7 |        400.7708 |     0.008219
+     8 |        108.5671 |     0.002226
+Populacao media: 1.949284
+
+Fila SEPARACAO (G/G/3/12)
+Clientes que entraram: 15190
+Clientes atendidos: 15099
+Clientes perdidos: 82
+Estado | Tempo acumulado | Probabilidade
+     0 |        288.1508 |     0.005909
+     1 |       2079.6191 |     0.042648
+     2 |       5531.2456 |     0.113431
+     3 |       8329.1987 |     0.170810
+     4 |       8568.6251 |     0.175720
+     5 |       6939.4678 |     0.142310
+     6 |       5202.3819 |     0.106687
+     7 |       3639.9486 |     0.074646
+     8 |       2738.4878 |     0.056159
+     9 |       2166.0724 |     0.044420
+    10 |       1762.7444 |     0.036149
+    11 |       1077.6161 |     0.022099
+    12 |        439.3605 |     0.009010
+Populacao media: 4.920780
+
+Total de clientes perdidos na rede: 126

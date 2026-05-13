@@ -1,0 +1,57 @@
+random:
+  a: 24
+  c: 6
+  m: 2003
+  seed: 8
+
+simulation:
+  random_count: 100000
+  first_arrival: 2.0
+
+arrivals:
+  queue: "ANTIFRAUDE"
+  min: 2.0
+  max: 4.0
+
+queues:
+  - id: "ANTIFRAUDE"
+    servers: 2
+    capacity: 12
+    service:
+      min: 3.0
+      max: 6.0
+    routes:
+      - probability: 0.65
+        target: "SEPARACAO"
+      - probability: 0.15
+        target: "ATENDIMENTO"
+      - probability: 0.20
+        target: exit
+
+  - id: "SEPARACAO"
+    servers: 3
+    capacity: 12
+    service:
+      min: 6.0
+      max: 12.0
+    routes:
+      - probability: 0.70
+        target: exit
+      - probability: 0.20
+        target: "ATENDIMENTO"
+      - probability: 0.10
+        target: "ANTIFRAUDE"
+
+  - id: "ATENDIMENTO"
+    servers: 2
+    capacity: 8
+    service:
+      min: 8.0
+      max: 14.0
+    routes:
+      - probability: 0.50
+        target: "ANTIFRAUDE"
+      - probability: 0.30
+        target: "SEPARACAO"
+      - probability: 0.20
+        target: exit

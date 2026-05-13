@@ -1,0 +1,54 @@
+Simulacao de rede de filas
+Tempo global da simulacao: 57132.7858
+Numeros pseudoaleatorios utilizados: 100000
+Encerrada por limite de aleatorios: sim
+
+Fila ANTIFRAUDE (G/G/2/12)
+Clientes que entraram: 22807
+Clientes atendidos: 22805
+Clientes perdidos: 0
+Estado | Tempo acumulado | Probabilidade
+     0 |        143.1188 |     0.002505
+     1 |      11221.1792 |     0.196405
+     2 |      22368.0974 |     0.391511
+     3 |      14786.3185 |     0.258806
+     4 |       5834.4428 |     0.102121
+     5 |       1847.4478 |     0.032336
+     6 |        623.0679 |     0.010906
+     7 |        225.0479 |     0.003939
+     8 |         74.4538 |     0.001303
+     9 |          9.3635 |     0.000164
+    10 |          0.2481 |     0.000004
+Populacao media: 2.430959
+
+Fila ATENDIMENTO (G/G/1/6)
+Clientes que entraram: 5785
+Clientes atendidos: 4997
+Clientes perdidos: 784
+Estado | Tempo acumulado | Probabilidade
+     0 |       2141.1078 |     0.037476
+     1 |       4898.2346 |     0.085734
+     2 |       7081.1957 |     0.123943
+     3 |       9481.7873 |     0.165961
+     4 |      11839.0989 |     0.207221
+     5 |      13782.2661 |     0.241232
+     6 |       7909.0954 |     0.138434
+Populacao media: 3.697147
+
+Fila SEPARACAO (G/G/2/8)
+Clientes que entraram: 16446
+Clientes atendidos: 12682
+Clientes perdidos: 3757
+Estado | Tempo acumulado | Probabilidade
+     0 |         16.4443 |     0.000288
+     1 |         35.2886 |     0.000618
+     2 |        188.7544 |     0.003304
+     3 |        496.7833 |     0.008695
+     4 |       1332.9321 |     0.023330
+     5 |       3686.2511 |     0.064521
+     6 |      11608.9556 |     0.203193
+     7 |      21474.0339 |     0.375862
+     8 |      18293.3425 |     0.320190
+Populacao media: 6.860944
+
+Total de clientes perdidos na rede: 4541
